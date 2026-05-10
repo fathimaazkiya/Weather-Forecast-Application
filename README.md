@@ -12,7 +12,7 @@ A full-stack weather application built with Java, Spring Boot, and Thymeleaf.
 3. Run `DemoApplication.java`
 
 ## How to Test
-Once the application has started and the terminal shows `Started DemoApplication`:
+0. Got to DemoApplication.java and click run. Once the application has started and the terminal shows `Started DemoApplication`:
 1. Open your web browser.
 2. Go to: `http://localhost:8080/`
 3. Enter a city name (e.g., "London") into the search bar and click "Check Weather".
