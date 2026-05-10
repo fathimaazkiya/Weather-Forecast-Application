@@ -6,6 +6,12 @@ A full-stack weather application built with Java, Spring Boot, and Thymeleaf.
 - Search by city name
 - Responsive web interface
 
+### Prerequisites
+To run this project, you will need:
+- **JDK 17** (or higher)
+- **VS Code** with the **Extension Pack for Java**
+- **Spring Boot Extension Pack** (optional but recommended)
+
 ## How to Run
 1. Clone the repo.
 2. Add your API key to `src/main/resources/application.properties`.
